@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya | Personal Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #080812;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #111122;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #a78bfa;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #a78bfa;
+}
+
+.hero {
+  min-height: 88vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px;
+  background: radial-gradient(circle, #24204c, #080812 65%);
+}
+
+.tag {
+  color: #c4b5fd;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 10vw, 80px);
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: #a78bfa;
+}
+
+.hero p {
+  color: #c4c4d4;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 28px;
+  background: #8b5cf6;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #6d28d9;
+  transform: scale(1.06);
+}
+
+section {
+  padding: 75px 9%;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  color: #a78bfa;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #151526;
+  border: 1px solid #343052;
+  border-radius: 18px;
+  padding: 28px;
+  max-width: 650px;
+  margin: 15px auto;
+  line-height: 2;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #a78bfa;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.grid .card {
+  width: 100%;
+}
+
+footer {
+  background: #111122;
+  padding: 25px;
+  text-align: center;
+  color: #aaa;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 18px 5%;
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 7px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ADITYA.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="tag">WELCOME TO MY WORLD</div>
+  <h1>I'm <span>Aditya</span></h1>
+  <p>Class 12th Student | Video Editor</p>
+  <p>Learning Today, Creating Tomorrow.</p>
+  <a href="#about" class="btn">Explore My Profile</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    Hello! I'm <b>Aditya</b>.<br>
+    I'm a student of Class 12th.<br>
+    I love video editing, technology and creativity.<br>
+    My goal is to learn new skills and improve every day.
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    🎓 <b>Class 12th</b><br>
+    Senior Secondary Student
+  </div>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="grid">
+    <div class="card">🎬<br>Video Editing</div>
+    <div class="card">🎨<br>Creative Design</div>
+    <div class="card">💻<br>Basic Coding</div>
+    <div class="card">🚀<br>Learning Technology</div>
+  </div>
+</section>
+
+<section>
+  <h2>Residence</h2>
+  <div class="card">
+    📍 Dilli More
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    Thanks for visiting my portfolio!<br>
+    Let's learn and create something amazing.
+    <br>
+    <a class="btn" href="mailto:">Email Me</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Aditya | Personal Portfolio
+  <br>Made with ❤️
+</footer>
+
+</body>
+</html>
